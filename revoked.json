@@ -1,15 +1,15 @@
 {
   "list": {
     "version": 1,
-    "serial": 6,
-    "issued": "2026-11-04T02:19:06+00:00",
+    "serial": 7,
+    "issued": "2026-11-04T05:26:03+00:00",
     "revoked": [
       {
         "id": "BB44D47E79F6",
-        "why": "L",
+        "why": "",
         "at": "2026-11-03"
       }
     ]
   },
-  "signature": "rSxgWIFGoTyKhJXr_35BOyZ2iU1x1SAieKG_m10r15tjuzWzyYFr8NDNF64vbWDJttjhaJnix82gpGx5eLFKDQ"
+  "signature": "iBXTsoJClIaeV7wPtzMzx1pEHEbcqudWTS1O9EsQF81HDS-pSMBCecNzdUZ6nz6G9_jkuwvffELMgQNEYADkDg"
 }
